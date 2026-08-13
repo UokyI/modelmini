@@ -1,0 +1,46 @@
+# OSX
+.DS_Store
+
+# node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Metro
+.metro-health-check*
+.haste_cache/
+
+# Android/IntelliJ
+android/build/
+android/app/build/
+android/.gradle/
+*.iml
+*.hprof
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.code-workspace
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+
+# iOS
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+
+# TypeScript / build
+*.tsbuildinfo
+dist/
+
+# Env
+.env
+.env.local
+
+# Downloaded models (never commit weights)
+*.gguf
+models_cache/
